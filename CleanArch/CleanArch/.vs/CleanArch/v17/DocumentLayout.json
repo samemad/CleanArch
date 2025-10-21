@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3BC6C662-5886-4107-BF2E-973B8E826906}|WebAPI\\WebAPI.csproj|f:\\lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\cleanarch\\cleanarch\\webapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BC6C662-5886-4107-BF2E-973B8E826906}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BC6C662-5886-4107-BF2E-973B8E826906}|WebAPI\\WebAPI.csproj|f:\\lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\cleanarch\\cleanarch\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BC6C662-5886-4107-BF2E-973B8E826906}|WebAPI\\WebAPI.csproj|solutionrelative:webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F810FB3F-E2DF-4414-A927-A82A4A78DCF5}|Application\\Application.csproj|f:\\lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\cleanarch\\cleanarch\\application\\services\\userserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F810FB3F-E2DF-4414-A927-A82A4A78DCF5}|Application\\Application.csproj|solutionrelative:application\\services\\userserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5787092-E9D6-4DC6-8375-C9C2822AF8B1}|Infrastructure\\Infrastructure.csproj|f:\\lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\cleanarch\\cleanarch\\infrastructure\\repos\\userrepoimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5787092-E9D6-4DC6-8375-C9C2822AF8B1}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\repos\\userrepoimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF4CDB26-12E7-48F5-956B-056D652416BB}|Domain\\Domain.csproj|f:\\lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\cleanarch\\cleanarch\\domain\\utils\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF4CDB26-12E7-48F5-956B-056D652416BB}|Domain\\Domain.csproj|solutionrelative:domain\\utils\\constants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B5787092-E9D6-4DC6-8375-C9C2822AF8B1}|Infrastructure\\Infrastructure.csproj|f:\\lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\cleanarch\\cleanarch\\infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B5787092-E9D6-4DC6-8375-C9C2822AF8B1}|Infrastructure\\Infrastructure.csproj|solutionrelative:infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF4CDB26-12E7-48F5-956B-056D652416BB}|Domain\\Domain.csproj|f:\\lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\cleanarch\\cleanarch\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FF4CDB26-12E7-48F5-956B-056D652416BB}|Domain\\Domain.csproj|solutionrelative:domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F810FB3F-E2DF-4414-A927-A82A4A78DCF5}|Application\\Application.csproj|f:\\lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\cleanarch\\cleanarch\\application\\dtos\\resquests\\userrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F810FB3F-E2DF-4414-A927-A82A4A78DCF5}|Application\\Application.csproj|solutionrelative:application\\dtos\\resquests\\userrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F810FB3F-E2DF-4414-A927-A82A4A78DCF5}|Application\\Application.csproj|f:\\lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\cleanarch\\cleanarch\\application\\iservices\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F810FB3F-E2DF-4414-A927-A82A4A78DCF5}|Application\\Application.csproj|solutionrelative:application\\iservices\\iuserservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F810FB3F-E2DF-4414-A927-A82A4A78DCF5}|Application\\Application.csproj|f:\\lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\cleanarch\\cleanarch\\application\\dtos\\responses\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F810FB3F-E2DF-4414-A927-A82A4A78DCF5}|Application\\Application.csproj|solutionrelative:application\\dtos\\responses\\userresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF4CDB26-12E7-48F5-956B-056D652416BB}|Domain\\Domain.csproj|f:\\lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\cleanarch\\cleanarch\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF4CDB26-12E7-48F5-956B-056D652416BB}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FF4CDB26-12E7-48F5-956B-056D652416BB}|Domain\\Domain.csproj|f:\\lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\cleanarch\\cleanarch\\domain\\irepos\\iuserrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FF4CDB26-12E7-48F5-956B-056D652416BB}|Domain\\Domain.csproj|solutionrelative:domain\\irepos\\iuserrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F810FB3F-E2DF-4414-A927-A82A4A78DCF5}|Application\\Application.csproj|f:\\lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\cleanarch\\cleanarch\\application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F810FB3F-E2DF-4414-A927-A82A4A78DCF5}|Application\\Application.csproj|solutionrelative:application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Program.cs",
+              "ToolTip": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\WebAPI\\Program.cs",
+              "RelativeToolTip": "WebAPI\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T09:37:53.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\WebAPI\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "WebAPI\\Controllers\\UsersController.cs",
+              "ToolTip": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\WebAPI\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "WebAPI\\Controllers\\UsersController.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAQwB4AAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T09:34:31.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Infrastructure",
+              "DocumentMoniker": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Infrastructure\\Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Infrastructure\\Infrastructure.csproj",
+              "ToolTip": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Infrastructure\\Infrastructure.csproj",
+              "RelativeToolTip": "Infrastructure\\Infrastructure.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-20T09:27:20.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Domain",
+              "DocumentMoniker": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "Domain\\Domain.csproj",
+              "ToolTip": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Domain\\Domain.csproj",
+              "RelativeToolTip": "Domain\\Domain.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-20T09:26:58.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Constants.cs",
+              "DocumentMoniker": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Domain\\Utils\\Constants.cs",
+              "RelativeDocumentMoniker": "Domain\\Utils\\Constants.cs",
+              "ToolTip": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Domain\\Utils\\Constants.cs",
+              "RelativeToolTip": "Domain\\Utils\\Constants.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAD4vxQAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T09:15:44.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRepoImpl.cs",
+              "DocumentMoniker": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Infrastructure\\Repos\\UserRepoImpl.cs",
+              "RelativeDocumentMoniker": "Infrastructure\\Repos\\UserRepoImpl.cs",
+              "ToolTip": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Infrastructure\\Repos\\UserRepoImpl.cs",
+              "RelativeToolTip": "Infrastructure\\Repos\\UserRepoImpl.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAAACEAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T09:10:01.227Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserServiceImpl.cs",
+              "DocumentMoniker": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Application\\Services\\UserServiceImpl.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\UserServiceImpl.cs",
+              "ToolTip": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Application\\Services\\UserServiceImpl.cs",
+              "RelativeToolTip": "Application\\Services\\UserServiceImpl.cs",
+              "ViewState": "AQIAADYAAAAAAAAAAAAYwDgAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T09:09:05.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserResponseDto.cs",
+              "DocumentMoniker": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Application\\DTOs\\Responses\\UserResponseDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\Responses\\UserResponseDto.cs",
+              "ToolTip": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Application\\DTOs\\Responses\\UserResponseDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\Responses\\UserResponseDto.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAoAAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T09:05:16.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserRequestDto.cs",
+              "DocumentMoniker": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Application\\DTOs\\Resquests\\UserRequestDto.cs",
+              "RelativeDocumentMoniker": "Application\\DTOs\\Resquests\\UserRequestDto.cs",
+              "ToolTip": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Application\\DTOs\\Resquests\\UserRequestDto.cs",
+              "RelativeToolTip": "Application\\DTOs\\Resquests\\UserRequestDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAgAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T09:04:55.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IUserService.cs",
+              "DocumentMoniker": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Application\\IServices\\IUserService.cs",
+              "RelativeDocumentMoniker": "Application\\IServices\\IUserService.cs",
+              "ToolTip": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Application\\IServices\\IUserService.cs",
+              "RelativeToolTip": "Application\\IServices\\IUserService.cs",
+              "ViewState": "AQIAAAEAAAAAAAAAAAD4vwsAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T09:04:00.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IUserRepo.cs",
+              "DocumentMoniker": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Domain\\IRepos\\IUserRepo.cs",
+              "RelativeDocumentMoniker": "Domain\\IRepos\\IUserRepo.cs",
+              "ToolTip": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Domain\\IRepos\\IUserRepo.cs",
+              "RelativeToolTip": "Domain\\IRepos\\IUserRepo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T09:02:30.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\User.cs",
+              "ToolTip": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Domain\\Entities\\User.cs",
+              "RelativeToolTip": "Domain\\Entities\\User.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAxwAoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T09:02:03.225Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Application",
+              "DocumentMoniker": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Application\\Application.csproj",
+              "RelativeDocumentMoniker": "Application\\Application.csproj",
+              "ToolTip": "F:\\Lectures\\\u062C\u0627\u0645\u0639\u0629 \u0627\u0644\u0631\u0627\u0632\u064A\\CleanArch\\CleanArch\\Application\\Application.csproj",
+              "RelativeToolTip": "Application\\Application.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-20T09:01:06.285Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

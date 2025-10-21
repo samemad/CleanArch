@@ -1,0 +1,17 @@
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Infrastructure\bin\Debug\net7.0\Infrastructure.deps.json
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Infrastructure\bin\Debug\net7.0\Infrastructure.dll
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Infrastructure\bin\Debug\net7.0\Infrastructure.pdb
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Infrastructure\bin\Debug\net7.0\Application.dll
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Infrastructure\bin\Debug\net7.0\Domain.dll
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Infrastructure\bin\Debug\net7.0\Application.pdb
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Infrastructure\bin\Debug\net7.0\Domain.pdb
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Infrastructure\obj\Debug\net7.0\Infrastructure.csproj.AssemblyReference.cache
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Infrastructure\obj\Debug\net7.0\Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Infrastructure\obj\Debug\net7.0\Infrastructure.AssemblyInfoInputs.cache
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Infrastructure\obj\Debug\net7.0\Infrastructure.AssemblyInfo.cs
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Infrastructure\obj\Debug\net7.0\Infrastructure.csproj.CoreCompileInputs.cache
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Infrastructure\obj\Debug\net7.0\Infrastr.15EFFBFE.Up2Date
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Infrastructure\obj\Debug\net7.0\Infrastructure.dll
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Infrastructure\obj\Debug\net7.0\refint\Infrastructure.dll
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Infrastructure\obj\Debug\net7.0\Infrastructure.pdb
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Infrastructure\obj\Debug\net7.0\ref\Infrastructure.dll

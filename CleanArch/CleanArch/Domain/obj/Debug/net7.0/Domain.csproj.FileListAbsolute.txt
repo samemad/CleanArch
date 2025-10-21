@@ -1,0 +1,12 @@
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Domain\bin\Debug\net7.0\Domain.deps.json
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Domain\bin\Debug\net7.0\Domain.dll
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Domain\bin\Debug\net7.0\Domain.pdb
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Domain\obj\Debug\net7.0\Domain.csproj.AssemblyReference.cache
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Domain\obj\Debug\net7.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Domain\obj\Debug\net7.0\Domain.AssemblyInfoInputs.cache
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Domain\obj\Debug\net7.0\Domain.AssemblyInfo.cs
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Domain\obj\Debug\net7.0\Domain.csproj.CoreCompileInputs.cache
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Domain\obj\Debug\net7.0\Domain.dll
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Domain\obj\Debug\net7.0\refint\Domain.dll
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Domain\obj\Debug\net7.0\Domain.pdb
+F:\Lectures\جامعة الرازي\CleanArch\CleanArch\Domain\obj\Debug\net7.0\ref\Domain.dll
